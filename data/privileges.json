@@ -1,0 +1,20 @@
+{
+  "collected_at": "2026-12-07T17:43:00",
+  "user": "nobody",
+  "uid": 65534,
+  "gid": 65534,
+  "groups": [
+    "nogroup"
+  ],
+  "is_root": false,
+  "sudo": false,
+  "sudo_note": "sudo binary not found",
+  "system_paths_writable": {
+    "/etc": false,
+    "/usr": false,
+    "/var": false,
+    "/opt": false,
+    "/root": false
+  },
+  "current_rights": "restricted"
+}

@@ -1,0 +1,15 @@
+{
+  "activated_at": "2026-12-07T17:43:30",
+  "product": "MostechOS",
+  "user": "nobody",
+  "rights_granted": "pending",
+  "basis": "needs one privileged run (root/sudo) to complete",
+  "capabilities": {
+    "install_packages": true,
+    "write_system_paths": false,
+    "manage_users": true,
+    "configure_services": true,
+    "reboot_without_prompts": true
+  },
+  "note": "On a normal desktop account (sudo present) activation grants FULL immediately; on this container (user 'nobody', no sudo) the record marks rights as PENDING until one privileged run."
+}

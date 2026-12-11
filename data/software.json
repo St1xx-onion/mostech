@@ -1,0 +1,26 @@
+{
+  "collected_at": "2026-12-07T17:42:32",
+  "package_managers_found": [
+    "apt",
+    "apt-get"
+  ],
+  "preferred_package_manager": "apt",
+  "has_build_toolchain": false,
+  "has_python": true,
+  "inventory": {
+    "package_managers": {
+      "apt": {"path": "/usr/bin/apt", "version": "apt 3.0.4 (amd64)"},
+      "apt-get": {"path": "/usr/bin/apt-get", "version": "apt 3.0.4 (amd64)"}
+    },
+    "build_tools": {},
+    "runtimes": {
+      "python3": {"path": "/usr/local/bin/python3", "version": "Python 3.12.16"},
+      "python": {"path": "/usr/local/bin/python", "version": "Python 3.12.16"},
+      "bash": {"path": "/usr/bin/bash", "version": "GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)"}
+    },
+    "essentials": {
+      "tar": {"path": "/usr/bin/tar", "version": "tar (GNU tar) 1.35"},
+      "gzip": {"path": "/usr/bin/gzip", "version": "gzip 1.13"}
+    }
+  }
+}

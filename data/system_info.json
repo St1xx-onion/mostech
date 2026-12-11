@@ -1,0 +1,35 @@
+{
+  "collected_at": "2026-12-07T17:42:23",
+  "os": {
+    "system": "Linux",
+    "release": "6.18.33.2-microsoft-standard-WSL2",
+    "machine": "x86_64"
+  },
+  "python": {
+    "version": "3.12.16",
+    "executable": "/usr/local/bin/python"
+  },
+  "hostname": "9f27c298a69b",
+  "cpu": {
+    "model": "12th Gen Intel(R) Core(TM) i5-12400F",
+    "logical_cpus": 12
+  },
+  "memory": {
+    "total_mb": 15916,
+    "available_mb": 14595
+  },
+  "disks": {
+    "/": {
+      "total_gb": 1081.1,
+      "free_gb": 1008.9
+    },
+    "/home": {
+      "total_gb": 1081.1,
+      "free_gb": 1008.9
+    },
+    "/tmp": {
+      "total_gb": 0.0,
+      "free_gb": 0.0
+    }
+  }
+}
